@@ -1,0 +1,1 @@
+Wiki stranica za GUI Televizor aplikaciju.
